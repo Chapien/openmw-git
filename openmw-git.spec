@@ -7,7 +7,7 @@
 # RecastNavigation
 %global         forgeurl3 https://github.com/recastnavigation/recastnavigation/
 
-%global         omwversion 0.51.0
+%global         omwversion 0.52.0
 %global         commitnum 40103
 
 # Supported architectures: x86_64, x86, ARMArch64, MIPS
@@ -218,6 +218,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.openmw.cs.desktop
 %dir %{_datadir}/openmw/resources
 %dir %{_datadir}/openmw/resources/vfs
 %dir %{_datadir}/openmw/resources/vfs/fonts
+%dir %{_datadir}/openmw/resources/logo
 %{_bindir}/openmw
 %{_bindir}/openmw-launcher
 %{_bindir}/openmw-bulletobjecttool
@@ -235,6 +236,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.openmw.cs.desktop
 %{_datadir}/openmw/resources/shaders
 %{_datadir}/openmw/resources/translations
 %{_datadir}/openmw/resources/vfs-mw
+%{_datadir}/openmw/resources/logo/moon.png
+%{_datadir}/openmw/resources/logo/star.png
 %{_datadir}/openmw/resources/vfs/builtin.omwscripts
 %{_datadir}/openmw/resources/vfs/animations
 %{_datadir}/openmw/resources/vfs/l10n
