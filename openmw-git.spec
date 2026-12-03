@@ -8,7 +8,7 @@
 %global         forgeurl3 https://github.com/recastnavigation/recastnavigation/
 
 %global         omwversion 0.52.0
-%global         commitnum 40197
+%global         commitnum 40205
 
 # Supported architectures: x86_64, x86, ARMArch64, MIPS
 # x86 does not currently build https://gitlab.com/OpenMW/openmw/-/issues/8625
